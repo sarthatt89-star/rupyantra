@@ -174,3 +174,18 @@ tbody tr{transition:background-color .2s}tbody tr:hover td{background:#F1F9F8}de
 @media(max-width:1020px){.tv-in{grid-template-columns:minmax(0,1fr)}.pipe{grid-template-columns:repeat(3,minmax(0,1fr))}.stg:not(:first-child)::before{display:none}}
 @media(max-width:700px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stg b{font-size:18px}.hero::before{width:260px;height:260px}.tv-in{gap:18px}}
 @media(prefers-reduced-motion:reduce){main,.hero *,.pb *,.vis .vc,.stg{animation:none!important}.js .rv,.js .mini tbody tr{opacity:1!important;transform:none!important;transition:none}}
+
+/* ===== v7: contrast, LCP-safe motion, compositor-only animations, a11y ===== */
+:root{--t:#17756E}.btn:hover{background:#115D57}.soon .n{color:#5E6F73}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100}.skip:focus{left:8px;background:#fff;color:var(--d);padding:10px 14px;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer .fh{color:var(--t2);font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}.fg{grid-template-columns:1.6fr 1fr 1fr 1fr}
+@keyframes pgIn{from{opacity:.55;transform:translateX(26px)}to{opacity:1;transform:none}}@keyframes pgInB{from{opacity:.55;transform:translateX(-26px)}to{opacity:1;transform:none}}main{animation-duration:.38s}
+@keyframes upL{from{transform:translateY(14px)}to{transform:none}}
+.hero .ey,.hero h1,.hero .lead,.hero .cta,.hero .small,.hero .vis,.pb .bc,.pb .back,.pb h1,.pb .lead{animation-name:upL}
+.hero .cta .btn:not(.l){animation:none}
+.stg{animation:stgT 7.2s ease-in-out infinite;animation-delay:calc(var(--i)*1.2s)}@keyframes stgT{0%,18%,100%{transform:none}7%{transform:translateY(-7px)}}
+.stg::after{content:"";position:absolute;inset:0;border-radius:16px;background:rgba(30,142,134,.55);opacity:0;pointer-events:none;animation:stgO 7.2s ease-in-out infinite;animation-delay:calc(var(--i)*1.2s)}@keyframes stgO{0%,18%,100%{opacity:0}7%{opacity:1}}.stg>*{position:relative;z-index:1}
+.js h2::after{width:54px;transform:scaleX(0);transform-origin:left;transition:transform .9s .25s ease}.js h2.in::after,.js .pb h2::after{width:54px;transform:none}
+.live::before{animation:pulse 1.8s infinite}@keyframes pulse{50%{opacity:.35;transform:scale(.7)}}
+@media(max-width:1020px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.fg{grid-template-columns:minmax(0,1fr)}}
