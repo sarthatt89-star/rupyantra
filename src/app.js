@@ -34,4 +34,4 @@ const io=new IntersectionObserver(en=>en.forEach(x=>{if(!x.isIntersecting)return
 els.forEach(e=>io.observe(e))};
 (window.requestIdleCallback?requestIdleCallback(initRv,{timeout:400}):setTimeout(initRv,150));
 })();
-document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.ib,.az button');if(!b||b.disabled)return;const r=b.getBoundingClientRect(),s=document.createElement('span'),d=Math.max(r.width,r.height)*2;s.className='rp';s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;b.appendChild(s);setTimeout(()=>s.remove(),650)});
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.ib,.az button,a.cd,.mi,.bn a,.bn button,.seg button,.qo,.stp button,summary,nav.top a,.chip,.sbig,.x');if(!b||b.disabled)return;const r=b.getBoundingClientRect(),s=document.createElement('span'),d=Math.max(r.width,r.height)*2;s.className='rp';s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;b.appendChild(s);setTimeout(()=>s.remove(),650)});
