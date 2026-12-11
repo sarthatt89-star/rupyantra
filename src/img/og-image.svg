@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial,Helvetica,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E2A32"/><stop offset="1" stop-color="#1B4A57"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<circle cx="1070" cy="90" r="250" fill="#2BB3A8" opacity=".22"/>
+<circle cx="70" cy="600" r="190" fill="#D99A2B" opacity=".18"/>
+<rect x="80" y="90" width="100" height="100" rx="22" fill="#2BB3A8"/>
+<text x="130" y="162" font-size="70" font-weight="700" text-anchor="middle" fill="#0E2A32">R</text>
+<text x="205" y="157" font-size="54" font-weight="700" fill="#fff">Rupyantra</text>
+<text x="80" y="330" font-size="66" font-weight="700" fill="#fff">Learn accounting from zero</text>
+<text x="80" y="400" font-size="36" fill="#C9DCDF">Free lessons, calculators, glossary</text>
+<text x="80" y="450" font-size="36" fill="#C9DCDF">and practical accounting tools</text>
+<g font-size="24" font-weight="700" fill="#fff" text-anchor="middle">
+<rect x="80" y="520" width="230" height="56" rx="28" fill="none" stroke="#2BB3A8" stroke-width="3"/><text x="195" y="556">Beginner</text>
+<rect x="330" y="520" width="230" height="56" rx="28" fill="none" stroke="#D99A2B" stroke-width="3"/><text x="445" y="556">Class 11 / +1</text>
+<rect x="580" y="520" width="230" height="56" rx="28" fill="none" stroke="#2BB3A8" stroke-width="3"/><text x="695" y="556">Practical</text>
+</g></svg>
