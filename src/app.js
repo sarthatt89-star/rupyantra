@@ -27,10 +27,11 @@ document.querySelectorAll('[data-filter]').forEach(i=>{const t=$(i.dataset.filte
 // scroll reveal and counters
 const fmt=v=>Math.round(v).toLocaleString('en-IN');
 const count=el=>{const v=+el.dataset.v;if(!isFinite(v))return;const t0=performance.now(),tick=t=>{const p=Math.min(1,(t-t0)/1200);el.textContent=fmt(v*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
-if(!RM&&'IntersectionObserver' in window){const sel='section h2,section>.w>.lead,section>.w>.n,.g>*,.tw.mini,.fig,.cyc-card,.tv-in>div,.pipe,.ar article>h2,.ar article>p,.ar article>ul,.ar article>.box,.ar article>details,.ar article>.tw,.pn,.ar aside,.sbig';
+const initRv=()=>{if(RM||!('IntersectionObserver' in window))return;const sel='section h2,section>.w>.lead,section>.w>.n,.g>*,.tw.mini,.fig,.cyc-card,.tv-in>div,.pipe,.ar article>h2,.ar article>p,.ar article>ul,.ar article>.box,.ar article>details,.ar article>.tw,.pn,.ar aside,.sbig';
 const els=[...document.querySelectorAll(sel)].filter(e=>!e.closest('#tool')&&e.getBoundingClientRect().top>innerHeight*.9);
 els.forEach(e=>{if(e.parentElement.classList.contains('g')){const i=[...e.parentElement.children].indexOf(e);e.style.setProperty('--d',(i%6)*.07+'s')}e.classList.add('rv')});
 const io=new IntersectionObserver(en=>en.forEach(x=>{if(!x.isIntersecting)return;const t=x.target;t.classList.add('in');t.querySelectorAll('.cu2').forEach(count);io.unobserve(t);setTimeout(()=>{t.classList.remove('rv');t.style.removeProperty('--d')},1500)}),{threshold:.1,rootMargin:'0px 0px -5% 0px'});
-els.forEach(e=>io.observe(e))}
+els.forEach(e=>io.observe(e))};
+(window.requestIdleCallback?requestIdleCallback(initRv,{timeout:400}):setTimeout(initRv,150));
 })();
 document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.ib,.az button');if(!b||b.disabled)return;const r=b.getBoundingClientRect(),s=document.createElement('span'),d=Math.max(r.width,r.height)*2;s.className='rp';s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;b.appendChild(s);setTimeout(()=>s.remove(),650)});
