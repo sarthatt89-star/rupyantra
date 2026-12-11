@@ -189,3 +189,20 @@ footer .fh{color:var(--t2);font-size:15px;font-weight:700;text-transform:upperca
 .js h2::after{width:54px;transform:scaleX(0);transform-origin:left;transition:transform .9s .25s ease}.js h2.in::after,.js .pb h2::after{width:54px;transform:none}
 .live::before{animation:pulse 1.8s infinite}@keyframes pulse{50%{opacity:.35;transform:scale(.7)}}
 @media(max-width:1020px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.fg{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== v8: touch feedback (no blue tap box, our own press animation) ===== */
+*{-webkit-tap-highlight-color:transparent}
+a,button,summary,label,select,input,.cd{touch-action:manipulation}
+.btn,.cd,.ib,.bn a,.bn button,.seg button,.qo,.az button,.stp button,summary,.mi,.chip,.sbig,nav.top a,.logo,.x{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+::selection{background:rgba(23,117,110,.25)}
+:focus:not(:focus-visible){outline:none}
+input[type=checkbox],input[type=radio]{accent-color:#17756E}
+a.cd,.mi,summary,.seg button,.qo,.stp button,.bn a,.bn button,.chip,.sbig,.x{position:relative;overflow:hidden}
+a.cd{transition:transform .18s ease,background-color .18s,border-color .18s,box-shadow .3s}
+a.cd:active{transform:scale(.965);background:#EAF5F3;border-color:var(--t)}.dk a.cd:active{background:#1B4A57}
+.btn:active{transform:scale(.94);background:#0F4F4A;box-shadow:none}.btn.o:active{background:var(--m);color:var(--t)}.btn.l:active{background:#DCEFEC}
+.mi:active{background:var(--m);transform:scale(.98)}summary:active{background:var(--m)}.seg button:active,.qo:active,.az button:active,.chip:active{transform:scale(.95)}
+.ib:active{transform:scale(.9);background:var(--d2)}
+.rp{background:rgba(23,117,110,.24)}
+.btn:not(.o):not(.l) .rp,.ib:not(.x) .rp,.dk .cd .rp,.bn .rp,.stp .on .rp,.seg .on .rp,.launch .rp{background:rgba(255,255,255,.42)}
+.js a.cd.rv.in:active{transform:scale(.965)}.sbig:active{transform:scale(.98);background:var(--m)}
