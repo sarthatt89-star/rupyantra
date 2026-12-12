@@ -206,3 +206,13 @@ a.cd:active{transform:scale(.965);background:#EAF5F3;border-color:var(--t)}.dk a
 .rp{background:rgba(23,117,110,.24)}
 .btn:not(.o):not(.l) .rp,.ib:not(.x) .rp,.dk .cd .rp,.bn .rp,.stp .on .rp,.seg .on .rp,.launch .rp{background:rgba(255,255,255,.42)}
 .js a.cd.rv.in:active{transform:scale(.965)}.sbig:active{transform:scale(.98);background:var(--m)}
+
+/* ===== v9: side-strip safety, back-button light, intro ===== */
+html{background:#0E2A32}
+.skip{left:8px;transform:translateY(-300%)}.skip:focus{transform:none}
+.intro{padding:34px 0 8px}.intro p{max-width:860px}.intro h2{margin-bottom:.4em}.intro a{color:var(--t);font-weight:600}
+.back{position:relative;overflow:hidden;isolation:isolate;background:transparent}
+.back::before{content:"";position:absolute;inset:-150%;background:conic-gradient(from 0deg,transparent 0 60%,rgba(43,179,168,.9) 80%,rgba(217,154,43,.75) 91%,transparent 100%);animation:spin 3.4s linear infinite;z-index:-2;pointer-events:none}
+.back::after{content:"";position:absolute;inset:2px;border-radius:6px;background:#0E2A32;z-index:-1;pointer-events:none}
+.back .rp{background:rgba(255,255,255,.35)}
+@media(prefers-reduced-motion:reduce){.back::before{animation:none}}
