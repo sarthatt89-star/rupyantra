@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rupyantra-psi.vercel.app/sitemap.xml
+Sitemap: https://rupyantra-psi.vercel.app/sitemap-index.xml
