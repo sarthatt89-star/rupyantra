@@ -1,0 +1,15 @@
+{
+  "name": "Rupyantra: Learn Accounting",
+  "short_name": "Rupyantra",
+  "description": "Free accounting lessons, calculators, a Hindi-English glossary and practice tools.",
+  "start_url": "/accounting/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0E2A32",
+  "theme_color": "#0E2A32",
+  "lang": "en-IN",
+  "icons": [
+    { "src": "/accounting/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/accounting/assets/apple-touch-icon.svg", "sizes": "180x180", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
