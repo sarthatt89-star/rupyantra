@@ -1,0 +1,44 @@
+# Rupyantra
+
+> Free accounting lessons, calculators, a Hindi-English glossary, core concepts and practice tools for beginners, Class 11 / +1 students and small businesses in India. Content is for education and practice, not professional accounting, tax or legal advice.
+
+## Learn
+- [Learning Center](https://rupyantra-psi.vercel.app/accounting/learn/): Beginner, Class 11 / +1 and Practical accounting lessons
+- [Introduction to Accounting](https://rupyantra-psi.vercel.app/accounting/learn/beginner/introduction-to-accounting/)
+- [Accounting Equation](https://rupyantra-psi.vercel.app/accounting/learn/beginner/accounting-equation/)
+- [Debit and Credit](https://rupyantra-psi.vercel.app/accounting/learn/beginner/debit-and-credit/)
+- [Golden Rules of Accounting](https://rupyantra-psi.vercel.app/accounting/learn/beginner/golden-rules-of-accounting/)
+- [Introduction to Journal Entries](https://rupyantra-psi.vercel.app/accounting/learn/beginner/introduction-to-journal-entries/)
+- [Core Accounting Concepts](https://rupyantra-psi.vercel.app/accounting/concepts/)
+
+## Reference
+- [Accounting Glossary (English and Hindi)](https://rupyantra-psi.vercel.app/accounting/glossary/)
+- [Accounting Tables and Tools](https://rupyantra-psi.vercel.app/accounting/tables/)
+- [Journal Entry to Balance Sheet Generator](https://rupyantra-psi.vercel.app/accounting/cycle/)
+
+## Calculators
+- [Browser-based Cash Book](https://rupyantra-psi.vercel.app/accounting/calculators/cash-and-day-books/browser-based-cash-book/): Record receipts and payments in cash and bank columns and see running balances instantly.
+- [Day-End Cash vs Sales Reconciliation](https://rupyantra-psi.vercel.app/accounting/calculators/cash-and-day-books/day-end-cash-vs-sales-reconciliation/): Match the cash that should be in the till with the cash actually counted at closing time.
+- [Subsidiary Books Builder](https://rupyantra-psi.vercel.app/accounting/calculators/cash-and-day-books/subsidiary-books-builder/): Enter purchases, sales and returns and get book totals, net GST and the posting entries.
+- [Petty Cash Book Builder](https://rupyantra-psi.vercel.app/accounting/calculators/cash-and-day-books/petty-cash-book-builder/): Track small cash payments under an imprest system and see how much to reimburse.
+- [Bank Reconciliation Statement](https://rupyantra-psi.vercel.app/accounting/calculators/banking-credit-and-bills/bank-reconciliation-statement/): Reconcile your cash book with the bank statement in the Indian format and see the journal entries.
+- [Udhaar / Khata Ageing Calculator](https://rupyantra-psi.vercel.app/accounting/calculators/banking-credit-and-bills/udhaar-khata-ageing-calculator/): Sort customer udhaar into 0–30, 31–60, 61–90 and 90+ day groups to see who needs a reminder.
+- [Bill of Exchange Calculator](https://rupyantra-psi.vercel.app/accounting/calculators/banking-credit-and-bills/bill-of-exchange-calculator/): Find the due date, discount and net proceeds when a bill of exchange is discounted with a bank.
+- [GST Accounting Entries Helper](https://rupyantra-psi.vercel.app/accounting/calculators/tax-and-journal-entries/gst-accounting-entries-helper/): Get the journal entries for GST on purchases and sales, within or across states.
+- [Bad Debts and RDD Calculator](https://rupyantra-psi.vercel.app/accounting/calculators/provisions-and-adjustments/bad-debts-and-rdd-calculator/): Work out bad debts, provision for doubtful debts and the total charge to profit and loss.
+- [Interest on Drawings Calculator](https://rupyantra-psi.vercel.app/accounting/calculators/provisions-and-adjustments/interest-on-drawings-calculator/): Calculate interest on drawings by the product method for any dates and rate.
+- [Final Accounts Adjustments Calculator](https://rupyantra-psi.vercel.app/accounting/calculators/provisions-and-adjustments/final-accounts-adjustments-calculator/): See how year-end adjustments change net profit, one line at a time.
+- [Fixed Asset Register Builder](https://rupyantra-psi.vercel.app/accounting/calculators/fixed-assets-and-depreciation/fixed-asset-register-builder/): List all fixed assets and see accumulated depreciation and book value up to any date.
+- [Depreciation Calculator](https://rupyantra-psi.vercel.app/accounting/calculators/fixed-assets-and-depreciation/depreciation-calculator/): Calculate straight line or written down value depreciation with a mid-year purchase and an optional sale.
+- [Asset Sale Gain/Loss Calculator](https://rupyantra-psi.vercel.app/accounting/calculators/fixed-assets-and-depreciation/asset-sale-gain-loss-calculator/): Find the profit or loss when a fixed asset is sold and get the journal entries.
+- [Single Entry to Final Accounts Converter](https://rupyantra-psi.vercel.app/accounting/calculators/financial-statements/single-entry-to-final-accounts-converter/): Convert opening and closing statements of affairs into net profit under the single entry system.
+- [Receipts & Payments to Income & Expenditure Converter](https://rupyantra-psi.vercel.app/accounting/calculators/financial-statements/receipts-and-payments-to-income-and-expenditure-converter/): Convert a receipts and payments account into an income and expenditure account for a non-profit.
+- [Cash Flow Statement Builder](https://rupyantra-psi.vercel.app/accounting/calculators/financial-statements/cash-flow-statement-builder/): Build a Class 12 cash flow statement by the indirect method with operating, investing and financing sections.
+- [Goodwill Valuation Calculator](https://rupyantra-psi.vercel.app/accounting/calculators/valuation-and-analysis/goodwill-valuation-calculator/): Value goodwill by average profit, super profit or capitalisation and compare all three.
+- [Accounting Ratios Calculator](https://rupyantra-psi.vercel.app/accounting/calculators/valuation-and-analysis/accounting-ratios-calculator/): Calculate liquidity, solvency, profitability and turnover ratios in the Indian format.
+- [Average Due Date Calculator](https://rupyantra-psi.vercel.app/accounting/calculators/valuation-and-analysis/average-due-date-calculator/): Find one date on which several payments due on different dates can be settled together.
+
+## Notes
+- Calculators run in the browser. Numbers entered are not sent to a server.
+- The GST helper only suggests journal entries and does not file GST returns.
+- Class 11 pages follow a general topic map. Chapter coverage differs between boards.
