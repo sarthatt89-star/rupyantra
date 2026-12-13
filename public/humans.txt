@@ -1,0 +1,9 @@
+/* TEAM */
+Site: Rupyantra
+Purpose: Free accounting lessons, calculators, glossary and practice tools
+
+/* SITE */
+Language: English (India), Hindi
+Standards: HTML5, CSS3, JavaScript (no frameworks, no tracking cookies by default)
+Hosting: Vercel
+Notes: Content is for education and practice. It is not professional accounting, tax or legal advice.
