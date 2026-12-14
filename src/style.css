@@ -224,3 +224,9 @@ body.out main,body.outb main{animation-duration:.14s}
 body.out::before,body.outb::before{content:"";position:fixed;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,#2BB3A8,#D99A2B);transform-origin:left;transform:scaleX(.04);animation:prog 12s cubic-bezier(.08,.6,.2,1) forwards;z-index:300;pointer-events:none}
 @keyframes prog{to{transform:scaleX(.93)}}
 .details-ans{margin:0}details ol{margin:0 0 .6em;padding-left:22px}
+
+/* Calculator working: formula, steps and meaning shown under each result */
+.wk{margin:14px 0;padding:14px 16px;border:1px solid var(--bd);border-radius:12px;background:#fff}
+.wk h4{margin:0 0 8px}
+.wk ul,.wk ol{margin:0;padding-left:22px}
+.wk li{margin:0 0 6px;overflow-wrap:anywhere}
