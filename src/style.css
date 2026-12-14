@@ -230,3 +230,5 @@ body.out::before,body.outb::before{content:"";position:fixed;left:0;top:0;right:
 .wk h4{margin:0 0 8px}
 .wk ul,.wk ol{margin:0;padding-left:22px}
 .wk li{margin:0 0 6px;overflow-wrap:anywhere}
+
+.by{color:var(--mu);font-size:15px;margin:0 0 14px}
