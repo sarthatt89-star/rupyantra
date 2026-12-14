@@ -860,7 +860,7 @@ exports.PR={
 "sum": [
 "Standards set how transactions are recorded and presented.",
 "ICAI issues accounting standards in India.",
-"Examples: AS 2 for inventories and AS 6 for depreciation."
+"Examples: AS 2 for inventories and AS 10 for property, plant and equipment (it also covers depreciation)."
 ],
 "q": [
 [
