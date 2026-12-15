@@ -203,4 +203,5 @@ const SMP=[['sitemap-learn.xml',[B+'learn/']],['sitemap-calculators.xml',[B+'cal
 for(const[f,pre]of SMP){const l=urls.filter(u=>pre.some(p=>u.startsWith(p)));l.forEach(u=>used.add(u));fs.writeFileSync(P.join(OUT,f),smx(l));smi.push(f)}
 const rest=urls.filter(u=>!used.has(u));fs.writeFileSync(P.join(OUT,'sitemap-pages.xml'),smx(rest));smi.push('sitemap-pages.xml');
 fs.writeFileSync(P.join(OUT,'sitemap-index.xml'),`<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${smi.map(f=>`<sitemap><loc>${SITE}/${f}</loc></sitemap>`).join('')}</sitemapindex>`);
+fs.readdirSync(OUT).filter(f=>/^sitemap.*\.xml$/.test(f)).forEach(f=>fs.copyFileSync(P.join(OUT,f),P.join(OUT,B,f)));
 console.log('Built',urls.length,'pages');
