@@ -10,3 +10,6 @@ exports.CONCEPTS=["Business Entity","Money Measurement","Going Concern","Account
 exports.UPDATED='2026-12-14';
 // Optional. Fill in your real details to show 'Written and reviewed by' on lessons and concepts, and in schema. Example: {name:'Your Name',role:'Commerce teacher'}
 exports.AUTHOR=null;
+
+// Google Search Console: paste your verification code here (the full <meta ...> tag also works), then commit. Keep it after verification.
+exports.GSC='';
