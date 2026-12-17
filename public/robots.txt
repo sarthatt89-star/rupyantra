@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://rupyantra-psi.vercel.app/sitemap.xml
 Sitemap: https://rupyantra-psi.vercel.app/sitemap-index.xml
+Sitemap: https://rupyantra-psi.vercel.app/accounting/sitemap.xml
