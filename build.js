@@ -137,6 +137,23 @@ const strongH2=(html,url,h1)=>{
     'How to read the result':`How to Read the ${T} Result`,'Input fields explained':`${T} Input Fields Explained`,'Assumptions and limitations':`${T} Assumptions and Limitations`,
     'The table':`The ${T} at a Glance`};
   return html.replace(/<h2( id="[^"]*")?>([^<]*)<\/h2>/g,(m,id,t)=>M[t]?`<h2${id||''}>${M[t]}</h2>`:m)};
+// Better titles and H1s for beginner lessons whose generic title did not say what the page is about: [title, h1]. Each title is 60 characters or fewer.
+const LTT={
+'beginner/introduction-to-accounting':['Introduction to Accounting: Meaning, Objectives and Examples','Introduction to Accounting'],
+'beginner/meaning-and-definition':['Meaning and Definition of Accounting with Features','Meaning and Definition of Accounting'],
+'beginner/objectives-of-accounting':['Objectives of Accounting: Main Aims Explained Simply','Objectives of Accounting'],
+'beginner/importance-of-accounting':['Importance of Accounting: Why Every Business Needs It','Importance of Accounting'],
+'beginner/advantages-and-limitations':['Advantages and Limitations of Accounting with Table','Advantages and Limitations of Accounting'],
+'beginner/bookkeeping-vs-accounting':['Bookkeeping vs Accounting: Differences with Examples','Bookkeeping vs Accounting'],
+'beginner/users-of-accounting-information':['Users of Accounting Information: Internal and External','Users of Accounting Information'],
+'beginner/types-of-accounting':['Types of Accounting: Financial, Cost and Management','Types of Accounting'],
+'beginner/basic-accounting-terminology':['Basic Accounting Terms Explained in English and Hindi','Basic Accounting Terminology'],
+'beginner/accounting-principles':['Accounting Principles: Concepts and Conventions Explained','Accounting Principles'],
+'beginner/types-of-accounts':['Types of Accounts: Personal, Real and Nominal Accounts','Types of Accounts'],
+'beginner/accounting-equation':['Accounting Equation: Formula, Meaning and Examples','Accounting Equation'],
+'beginner/golden-rules-of-accounting':['Golden Rules of Accounting with Examples and Table','Golden Rules of Accounting'],
+'beginner/debit-and-credit':['Debit and Credit Rules in Accounting with Examples','Debit and Credit'],
+'beginner/introduction-to-journal-entries':['Journal Entries: Format, Steps and Solved Examples','Introduction to Journal Entries']};
 function shell(o){o.desc=fitD(o.desc);o.title=fitT(o.title);o.body=autoLink(o.body,o.url);o.body=strongH2(o.body,o.url,o.h1);
 const crumbs=o.crumbs||[],ld={"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":crumbs.map((c,i)=>({"@type":"ListItem","position":i+1,"name":c[0],"item":c[1]?SITE+c[1]:SITE+o.url}))},...(o.ld||[])]};
 const parent=(crumbs.length>1&&crumbs[crumbs.length-2][1])||B;
@@ -161,7 +178,7 @@ const lvUrl=k=>B+'learn/'+S(k)+'/',lsUrl=(k,n)=>lvUrl(k)+S(n)+'/';
 for(const[lv,names]of Object.entries(M.LEVELS))names.forEach((n,i)=>{let d=L[S(lv)+'/'+S(n)];if(!d)return;let canon;if(d.alias){const[al,an]=d.alias.split('/'),ak=Object.keys(M.LEVELS).find(k=>S(k)==al),a2=M.LEVELS[ak].find(x=>S(x)==an),src=L[d.alias];canon=lsUrl(ak,a2);d={...src,...d,desc:M.LABEL[lv]+' notes. '+src.desc,sections:[...(d.pre||[]),...src.sections]}}const u=lsUrl(lv,n),cr=[['Home',B],['Learning Center',B+'learn/'],[M.LABEL[lv],B+'learn/#'+S(lv)],[n,null]];
 const nb=j=>names[j]&&L[S(lv)+'/'+S(names[j])]?names[j]:null,pv=nb(i-1),nx=nb(i+1);
 search.push(['Lessons',n,M.LABEL[lv],u]);
-write(u,shell({url:u,canon,crumbs:cr,title:(()=>{const t=n+(lv=='Beginner'?'':' ('+lv+')');return T60(t+': Meaning, Rules and Examples | Rupyantra',t+': Meaning, Rules and Examples',t+': Notes and Examples',t)})(),desc:d.desc,h1:n,lead:d.def,ld:[ART(n,d.desc,u),...faqLD(d.faq)],
+write(u,shell({url:u,canon,crumbs:cr,title:LTT[S(lv)+'/'+S(n)]?LTT[S(lv)+'/'+S(n)][0]:(()=>{const t=n+(lv=='Beginner'?'':' ('+lv+')');return T60(t+': Meaning, Rules and Examples | Rupyantra',t+': Meaning, Rules and Examples',t+': Notes and Examples',t)})(),desc:d.desc,h1:LTT[S(lv)+'/'+S(n)]?LTT[S(lv)+'/'+S(n)][1]:n,lead:d.def,ld:[ART(n,d.desc,u),...faqLD(d.faq)],
 body:`<section><div class="w ar"><article>${BY}<div class="box hi"><b>Simple Hindi explanation</b><br><span lang="hi">${d.hi}</span></div>${secs(d.sections)}<h2 id="real-life-example">Real-life example</h2><p>${d.example}</p>${fmla(d)}<h2 id="common-mistakes">Common mistakes</h2><ul>${d.mistakes.map(x=>`<li>${x}</li>`).join('')}</ul>${extras(d)}${PXH(LT[S(n)],u)}${faqH(d.faq)}${REF(lv=='Beginner'?['n']:['n','i'])}<div class="pn">${pv?`<a class="btn o" href="${lsUrl(lv,pv)}">← ${pv}</a>`:'<span></span>'}${nx?`<a class="btn" href="${lsUrl(lv,nx)}">${nx} →</a>`:''}</div></article>${aside(d.sections.concat([{h:'Real-life example'}].concat(d.formulas?[{h:'Formulas'}]:[],d.steps?[{h:'Step-by-step solution'}]:[],[{h:'Common mistakes'}],d.sum?[{h:'Key takeaways'},{h:'Practice questions'},{h:'MCQs'}]:[])),d.rel,`${relLessons(d,u,canon)}<h3>Tools</h3><a href="${B}calculators/">All calculators</a>`)}</div></section>`}),!!canon)});
 write(B+'learn/',shell({url:B+'learn/',crumbs:[['Home',B],['Learning Center',null]],title:'Learn Accounting: Beginner, Class 11 and Practical Lessons',desc:'Accounting lessons from beginner to Class 11 and practical business records, with Hindi explanations, examples and FAQs.',h1:'Learning Center',lead:'Three levels, from zero to real business records. Lessons marked Coming soon are being written.',
 body:`<section><div class="w">${Object.entries(M.LEVELS).map(([k,v])=>`<h2 id="${S(k)}" style="margin-top:36px">${M.LABEL[k]}</h2><div class="g g3">${v.map((n,i)=>card(L[S(k)+'/'+S(n)]?lsUrl(k,n):null,n,'Lesson '+(i+1)+' of '+v.length)).join('')}</div>`).join('')}</div></section>`}));
